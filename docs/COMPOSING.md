@@ -179,7 +179,7 @@ Every shape still needs new material (§3, How much material). In Variation, Loo
 
 ### Phrases and lengths
 
-Each phrase restarts the count; its strongest point is the cadence landing on the next phrase's first beat. Lengths are uneven unless evenness is the point: 16 8 8 24 2 2 2 16 16.
+Each phrase restarts the count; its strongest point is the cadence landing on the next phrase's first beat. Lengths can be uneven, unless evenness is the point: 16 8 8 24 2 2 2 16 16.
 
 ### Contrast
 

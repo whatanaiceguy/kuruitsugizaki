@@ -340,6 +340,8 @@ def analyse(path: str, start: float, end: float | None, bpm: float | None, out: 
     full.append(f"level and width: rms {integ:.1f} dBFS, peak {20 * np.log10(np.max(np.abs(st)) + 1e-12):.1f} dBFS, "
                 f"corr mean {corr.mean():+.2f}, side/mid {10 * np.log10((s ** 2).sum() / max((m ** 2).sum(), 1e-12)):.1f} dB")
     out.with_suffix(".txt").write_text("\n".join(full) + "\n", encoding="utf-8")
+    import scores   # behind the report: track scores for checks, not shown
+    scores.write(path, out.with_suffix(".scores.json"), start, end, wa, mono)
     if detail:
         print("\n".join(full))
     else:
