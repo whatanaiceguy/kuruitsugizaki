@@ -123,6 +123,12 @@ def clip_offset(c: dict) -> int:
     return 0 if off == 0xFFFFFFFF else off
 
 
+def pattern_span(c: dict) -> list | None:
+    b = bytes.fromhex(c.get("raw24") or "ff" * 8)
+    lo, hi = (int.from_bytes(b[i:i + 4], "little", signed=True) for i in (0, 4))
+    return None if (lo, hi) in ((-1, -1), (0, c["len"])) else [lo, hi]
+
+
 def sounding(doc: dict, arr: dict) -> dict:
     ppq = doc["project"]["ppq"]
     pats = {p["id"]: p["notes"] for p in doc["patterns"]}
@@ -270,6 +276,8 @@ def to_compact(doc: dict, unused: bool = False) -> dict:
             r = [c["track"], *c["at"], c["len"], src]
             if "trim" in c:
                 r.append([round(x, 4) for x in c["trim"]])
+            elif c.get("pattern") and (span := pattern_span(c)):
+                r.append(span)
             rows.append(r)
         entry = {"name": a["name"], "clips": rows}
         if parked:
