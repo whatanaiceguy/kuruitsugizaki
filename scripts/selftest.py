@@ -47,8 +47,8 @@ PORTABLE = {
         {"id": "beat", "notes": [[1, b, 0, 24, "C5", 100, "kick"] for b in (1, 2, 3, 4)] + [[1, b, t, 12, "C5", 80, "hat"] for b in (1, 2, 3, 4) for t in (0, 48)]},
         {"id": "line", "notes": [[1, 1, 0, 192, "D#4", 100, "lead"], [1, 3, 0, 96, "F#4", 100, "lead"], [1, 4, 0, 96, "A#4", 100, "lead"]]},
     ],
-    "clip_cols": ["track", "bar", "beat", "tick", "len", "src", "trim?"],
-    "arrangements": [{"name": "Arrangement", "clips": [[1, b, 1, 0, 384, "beat"] for b in range(1, 9)] + [[2, b, 1, 0, 384, "line"] for b in range(5, 9)] + [[2, 8, 3, 0, 192, "line", [192, 384]], [3, 1, 1, 0, 3072, "a0"]]}],
+    "clip_cols": ["track", "bar", "beat", "tick", "len", "src", "trim?", "muted?"],
+    "arrangements": [{"name": "Arrangement", "clips": [[1, b, 1, 0, 384, "beat"] for b in range(1, 9)] + [[1, 9, 1, 0, 384, "beat", None, True]] + [[2, b, 1, 0, 384, "line"] for b in range(5, 9)] + [[2, 8, 3, 0, 192, "line", [192, 384]], [3, 1, 1, 0, 3072, "a0"]]}],
 }
 
 
@@ -67,11 +67,12 @@ def main():
     back = view.read(str(out / "portable.flp"), "compact")
     check([i["id"] for i in back["instruments"]] == ["kick", "hat", "lead"]
           and sum(len(p["notes"]) for p in back["patterns"]) == 15
-          and len(back["arrangements"][0]["clips"]) == 14
+          and len(back["arrangements"][0]["clips"]) == 15
+          and [c for c in back["arrangements"][0]["clips"] if len(c) > 7] == [[1, 9, 1, 0, 384, "p1", None, True]]
           and [c for c in back["arrangements"][0]["clips"] if c[1:5] == [8, 3, 0, 192]] == [[2, 8, 3, 0, 192, "p2", [192, 384]]]
           and {(e["track"], e["slot"], e["plugin"]) for e in back["mixer_effects"]} == {(3, 0, "Fruity Limiter"), (0, 9, "Fruity Limiter")}
           and back["automation"][0]["target"] == {"mixer": 0, "param": "vol"},
-          "it reads back as written: instruments, notes, clips, a pattern clip's span, effects, automation")
+          "it reads back as written: instruments, notes, clips, a pattern clip's span, a muted clip, effects, automation")
     built = [out / "portable.flp"]
     if sys.platform == "win32":
         try:

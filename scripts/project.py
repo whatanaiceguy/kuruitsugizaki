@@ -198,8 +198,10 @@ def export(path: str) -> dict:
                     tpl = item_templates()["channel"]
                 if r[19] & 0x80:
                     clip["_flag_b19"] = True
+                if r[19] & 0x20:
+                    clip["muted"] = True
                 t16 = bytearray(tpl[16:24])
-                t16[3] = (t16[3] & 0x7F) | (r[19] & 0x80)
+                t16[3] = (t16[3] & 0x5F) | (r[19] & 0xA0)
                 if r[16:24] != t16:
                     clip["raw16"] = r[16:24].hex()
                 if size == ITEM and r[36:80] != tpl[36:80]:

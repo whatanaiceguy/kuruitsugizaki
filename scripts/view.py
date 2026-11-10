@@ -104,7 +104,7 @@ def summarize(doc: dict) -> dict:
             s = tick(c["at"], ppq)
             e = s + c["len"]
             end = max(end, e)
-            tracks[c["track"]].append(f"{src}@{bars(s, ppq) + 1:g}-{bars(e, ppq) + 1:g}")
+            tracks[c["track"]].append(f"{src}@{bars(s, ppq) + 1:g}-{bars(e, ppq) + 1:g}" + (" muted" if c.get("muted") else ""))
         out["arrangements"].append({"name": a["name"], "length_bars": bars(end, ppq), "clips": len(a["clips"]),
                                     "parts_per_bar": [f"{bar_range(s, e)}: {len(ks)} {' '.join(ks)}".rstrip() for s, e, ks in parts_per_bar(doc, a)],
                                     "tracks":{t: (v if len(v) <= 12 else pick.even(v, 12) + [f"12 of {len(v)}, spread from first to last"]) for t, v in sorted(tracks.items())}})
@@ -132,16 +132,17 @@ def pattern_span(c: dict) -> list | None:
 def sounding(doc: dict, arr: dict) -> dict:
     ppq = doc["project"]["ppq"]
     pats = {p["id"]: p["notes"] for p in doc["patterns"]}
+    off_ch = {c["id"] for c in doc["instruments"] + doc["samples"] if c.get("muted")}
     events = defaultdict(list)
     for c in arr["clips"]:
         s = tick(c["at"], ppq)
-        if s >= PARKED:
+        if s >= PARKED or c.get("muted") or c.get("audio") in off_ch:
             continue
         if c.get("pattern") in pats:
             off = clip_offset(c)
             for n in pats[c["pattern"]]:
                 t = tick(n["at"], ppq) - off
-                if 0 <= t < c["len"]:
+                if 0 <= t < c["len"] and n["inst"] not in off_ch:
                     events[n["inst"]].append((s + t, min(s + t + n["len"], s + c["len"]), n["key"]))
         elif c.get("audio"):
             events[c["audio"]].append((s, s + c["len"], "x"))
@@ -234,7 +235,7 @@ def read(path: str, view: str = "summary", patterns: list[str] | None = None, ar
 
 PARKED = 1 << 30  # FL parks clips near 2**31 ticks, some just under it (2**31 - 128 in six of one person's projects)
 NOTE_COLS = ["bar", "beat", "tick", "len", "key", "vel", "inst"]
-CLIP_COLS = ["track", "bar", "beat", "tick", "len", "src", "trim?"]
+CLIP_COLS = ["track", "bar", "beat", "tick", "len", "src", "trim?", "muted?"]
 
 
 def to_compact(doc: dict, unused: bool = False) -> dict:
@@ -274,10 +275,11 @@ def to_compact(doc: dict, unused: bool = False) -> dict:
                 continue
             src = c.get("pattern") or (f"s{si[c['audio']]}" if "audio" in c else f"a{ai[c['automation']]}" if "automation" in c else c.get("channel"))
             r = [c["track"], *c["at"], c["len"], src]
-            if "trim" in c:
-                r.append([round(x, 4) for x in c["trim"]])
-            elif c.get("pattern") and (span := pattern_span(c)):
+            span = [round(x, 4) for x in c["trim"]] if "trim" in c else pattern_span(c) if c.get("pattern") else None
+            if span or c.get("muted"):
                 r.append(span)
+            if c.get("muted"):
+                r.append(True)
             rows.append(r)
         entry = {"name": a["name"], "clips": rows}
         if parked:
@@ -310,6 +312,8 @@ def from_compact(c: dict) -> dict:
                 clip["pattern"] = src
             if len(r) > 6 and r[6] is not None:
                 clip["trim"] = r[6]
+            if len(r) > 7 and r[7]:
+                clip["muted"] = True
             clips.append(clip)
         doc["arrangements"].append({"name": a["name"], "clips": clips})
     return doc
