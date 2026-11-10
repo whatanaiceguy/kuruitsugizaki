@@ -94,7 +94,7 @@ Path("compositions/<piece>/<piece>.json").write_text(json.dumps(doc, separators=
 
 Run it from the repo root with the repo's environment: `.venv/Scripts/python compositions/<piece>/<piece>.py`.
 
-**Notes always go through a pattern; patterns go on the playlist as clips.** A pattern can hold any number of instruments. Placing a whole-song pattern once at bar 1 (`[track, 1, 1, 0, length, pattern_id]`) and writing notes at their bars is the simplest arrangement; separate patterns placed several times is the other. Instrument and pattern ids must not look like `s<N>` or `a<N>`: a clip `src` of that shape is read as a sample or automation pointer.
+**Notes always go through a pattern; patterns go on the playlist as clips.** A pattern can hold any number of instruments. Placing a whole-song pattern once at bar 1 (`[track, 1, 1, 0, length, pattern_id]`) and writing notes at their bars is the simplest arrangement; separate patterns placed several times is the other. Instrument and pattern ids must not look like `s<N>` or `a<N>`: a clip `src` of that shape is read as a sample or automation pointer. A pattern clip's `trim` is `[start, end]` in ticks inside the pattern, given when the clip does not play from the pattern's start: `[track, 9, 1, 0, 384, "riff", [192, 576]]` plays the riff from its second beat.
 
 ### Positions: beat plus subdivision
 
@@ -183,7 +183,6 @@ The render is numbers and pictures, not sound. The user listens; their verdict d
 - **Save before opening another project.** `project_write(open=True)` and `fl_render` do it; anything else that closes FL or opens a file should save through the bridge first.
 - **FL resaves a project it has open.** Treat anything in `projects/music/` as FL's copy; rebuild from `compositions/` to get the written file.
 - **Don't name an instrument or pattern `s1`, `a2` and the like.** In a compact document a clip `src` of `s<N>` or `a<N>` is read as a sample or automation pointer.
-- **The compact view drops a clip's start offset inside its pattern.** A clip that starts playing a pattern from its middle reads back as starting from the pattern's start; use `view="full"` for such projects.
 - **A vocal to a key: stretch, not resample.** The writer cannot set FL's per-clip stretch mode, so shift it offline (`librosa.effects.pitch_shift`) into a new WAV; resampling changes its speed too.
 - **FLEX arrives with its own delay and reverb on.** Loaded by preset name, every FLEX channel came up with Delay on (ping pong, mix 50%, feedback 63%) and Reverb on (mix 50%): a ~10 s tail on every note, only 8-12 dB down 2 s after note-off. Switch them off per channel with flat automation clips, `{"channel": id, "param": n}`: 37 Delay switch, 38 Reverb switch, 25 Delay mix, 30 Reverb mix (all 0). Dry, the Essential Strings, Winds and Pianos fall silent within 0.5 s of note-off.
 - **Scratch goes in the repo's `tmp/`.**
