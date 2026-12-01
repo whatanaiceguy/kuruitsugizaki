@@ -1,0 +1,776 @@
+index	name	value	display	at 0	at 0.25	at 0.5	at 0.75	at 1
+0	Beats Per Minute	0.3571	120	20	90	160	230	300
+1	Chorus Filter Cutoff	0.4062	60	8	40	72	104	136
+2	Chorus Delay 1	0.2296	1.95312ms	0.976562ms	2.07746ms	4.41941ms	9.40149ms	19.9999ms
+3	Chorus Delay 2	0.6887	7.8125 ms	0.976562 ms	2.07746 ms	4.41941 ms	9.40149 ms	19.9999 ms
+4	Chorus Mix	0.5000	50%	0%	25%	50%	75%	100%
+5	Chorus Feedback	0.7105	40%	-95%	-47.5%	0%	47.5%	95%
+6	Chorus Frequency	0.3333	8 s	64 s	13.4543 s	2.82843 s	0.594604 s	0.125 s
+7	Chorus Mod Depth	0.5000	50%	0%	25%	50%	75%	100%
+8	Chorus Switch	0.0000	Off	Off	Off	On	On	On
+9	Chorus Sync	0.3333	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Dotted	Tempo Triplets
+10	Chorus Tempo	0.4000	4/1	Freeze	8/1	2/1	1/4	1/16
+11	Compressor Attack	0.5000	50%	0%	25%	50%	75%	100%
+12	Compressor Band Gain	0.6950	11.7 dB	-30 dB	-15 dB	0 dB	15 dB	30 dB
+13	Band Lower Ratio	0.9000	0.8	-1	-0.5	0	0.5	1
+14	Band Lower Threshold	0.5500	-36 dB	-80 dB	-60 dB	-40 dB	-20 dB	0 dB
+15	Band Upper Ratio	0.8570	0.857	0	0.25	0.5	0.75	1
+16	Band Upper Threshold	0.6875	-25 dB	-80 dB	-60 dB	-40 dB	-20 dB	0 dB
+17	Compressor Enabled Bands	0.0000	Multiband	Multiband	Low Band	High Band	High Band	Single Band
+18	Compressor High Gain	0.7717	16.3 dB	-30 dB	-15 dB	0 dB	15 dB	30 dB
+19	High Lower Ratio	0.9000	0.8	-1	-0.5	0	0.5	1
+20	High Lower Threshold	0.5625	-35 dB	-80 dB	-60 dB	-40 dB	-20 dB	0 dB
+21	High Upper Ratio	1.0000	1	0	0.25	0.5	0.75	1
+22	High Upper Threshold	0.6250	-30 dB	-80 dB	-60 dB	-40 dB	-20 dB	0 dB
+23	Compressor Low Gain	0.7717	16.3 dB	-30 dB	-15 dB	0 dB	15 dB	30 dB
+24	Low Lower Ratio	0.9000	0.8	-1	-0.5	0	0.5	1
+25	Low Lower Threshold	0.5625	-35 dB	-80 dB	-60 dB	-40 dB	-20 dB	0 dB
+26	Low Upper Ratio	0.9000	0.9	0	0.25	0.5	0.75	1
+27	Low Upper Threshold	0.6500	-28 dB	-80 dB	-60 dB	-40 dB	-20 dB	0 dB
+28	Compressor Switch	0.0000	Off	Off	Off	On	On	On
+29	Compressor Release	0.5000	50%	0%	25%	50%	75%	100%
+30	Delay Mix	0.3334	33.34%	0%	25%	50%	75%	100%
+31	Delay Feedback	0.7500	50%	-100%	-50%	0%	50%	100%
+32	Delay Filter Cutoff	0.4062	60	8	40	72	104	136
+33	Delay Filter Spread	1.0000	1	0	0.25	0.5	0.75	1
+34	Delay Frequency	0.3636	0.25 secs	4 secs	0.594604 secs	0.0883883 secs	0.013139 secs	0.00195312 secs
+35	Delay Switch	0.0000	Off	Off	Off	On	On	On
+36	Delay Style	0.0000	Mono	Mono	Stereo	Ping Pong	Ping Pong	Mid Ping Pong
+37	Delay Sync	0.3333	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Dotted	Tempo Triplets
+38	Delay Tempo	0.6250	1/8	4/1	1/1	1/4	1/16	1/64
+39	Distortion Drive	0.5000	0 dB	-30 dB	-15 dB	0 dB	15 dB	30 dB
+40	Distortion Filter Blend	0.0000	0	0	0.5	1	1.5	2
+41	Distortion Filter Cutoff	0.5625	80 semitones	8 semitones	40 semitones	72 semitones	104 semitones	136 semitones
+42	Distortion Filter Order	0.0000	None	None	Pre	Pre	Post	Post
+43	Distortion Filter Resonance	0.5000	50%	0%	25%	50%	75%	100%
+44	Distortion Mix	1.0000	1	0	0.25	0.5	0.75	1
+45	Distortion Switch	0.0000	Off	Off	Off	On	On	On
+46	Distortion Type	0.0000	Soft Clip	Soft Clip	Hard Clip	Sine Fold	Bit Crush	Down Sample
+47	Effect Chain Order	0.0000	0	0	90720	181440	272159	362879
+48	Envelope 1 Attack	0.0629	0.000499534 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+49	Envelope 1 Attack Power	0.5000	0	-20	-10	0	10	20
+50	Envelope 1 Decay	0.4204	1 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+51	Envelope 1 Decay Power	0.4500	-2	-20	-10	0	10	20
+52	Envelope 1 Release	0.2302	0.0899194 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+53	Envelope 1 Release Power	0.4500	-2	-20	-10	0	10	20
+54	Envelope 1 Sustain	1.0000	1	0	0.25	0.5	0.75	1
+55	Envelope 2 Attack	0.0629	0.000499534 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+56	Envelope 2 Attack Power	0.5000	0	-20	-10	0	10	20
+57	Envelope 2 Decay	0.4204	1 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+58	Envelope 2 Decay Power	0.4500	-2	-20	-10	0	10	20
+59	Envelope 2 Release	0.2302	0.0899194 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+60	Envelope 2 Release Power	0.4500	-2	-20	-10	0	10	20
+61	Envelope 2 Sustain	1.0000	1	0	0.25	0.5	0.75	1
+62	Envelope 3 Attack	0.0629	0.000499534 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+63	Envelope 3 Attack Power	0.5000	0	-20	-10	0	10	20
+64	Envelope 3 Decay	0.4204	1 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+65	Envelope 3 Decay Power	0.4500	-2	-20	-10	0	10	20
+66	Envelope 3 Release	0.2302	0.0899194 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+67	Envelope 3 Release Power	0.4500	-2	-20	-10	0	10	20
+68	Envelope 3 Sustain	1.0000	1	0	0.25	0.5	0.75	1
+69	Envelope 4 Attack	0.0629	0.000499534 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+70	Envelope 4 Attack Power	0.5000	0	-20	-10	0	10	20
+71	Envelope 4 Decay	0.4204	1 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+72	Envelope 4 Decay Power	0.4500	-2	-20	-10	0	10	20
+73	Envelope 4 Release	0.2302	0.0899194 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+74	Envelope 4 Release Power	0.4500	-2	-20	-10	0	10	20
+75	Envelope 4 Sustain	1.0000	1	0	0.25	0.5	0.75	1
+76	Envelope 5 Attack	0.0629	0.000499534 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+77	Envelope 5 Attack Power	0.5000	0	-20	-10	0	10	20
+78	Envelope 5 Decay	0.4204	1 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+79	Envelope 5 Decay Power	0.4500	-2	-20	-10	0	10	20
+80	Envelope 5 Release	0.2302	0.0899194 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+81	Envelope 5 Release Power	0.4500	-2	-20	-10	0	10	20
+82	Envelope 5 Sustain	1.0000	1	0	0.25	0.5	0.75	1
+83	Envelope 6 Attack	0.0629	0.000499534 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+84	Envelope 6 Attack Power	0.5000	0	-20	-10	0	10	20
+85	Envelope 6 Decay	0.4204	1 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+86	Envelope 6 Decay Power	0.4500	-2	-20	-10	0	10	20
+87	Envelope 6 Release	0.2302	0.0899194 secs	0 secs	0.125001 secs	2.00002 secs	10.1251 secs	32.0003 secs
+88	Envelope 6 Release Power	0.4500	-2	-20	-10	0	10	20
+89	Envelope 6 Sustain	1.0000	1	0	0.25	0.5	0.75	1
+90	EQ Band Cutoff	0.5625	80 semitones	8 semitones	40 semitones	72 semitones	104 semitones	136 semitones
+91	EQ Band Gain	0.5000	0 dB	-15 dB	-7.5 dB	0 dB	7.5 dB	15 dB
+92	EQ Band Resonance	0.4473	20.0077	0	6.25	25	56.25	100
+93	EQ High Cutoff	0.7188	100 semitones	8 semitones	40 semitones	72 semitones	104 semitones	136 semitones
+94	EQ High Gain	0.5000	0 dB	-15 dB	-7.5 dB	0 dB	7.5 dB	15 dB
+95	EQ High Mode	0.0000	Shelf	Shelf	Shelf	Low Pass	Low Pass	Low Pass
+96	EQ High Resonance	0.3163	10.0046	0	6.25	25	56.25	100
+97	EQ Low Cutoff	0.2500	40 semitones	8 semitones	40 semitones	72 semitones	104 semitones	136 semitones
+98	EQ Low Gain	0.5000	0 dB	-15 dB	-7.5 dB	0 dB	7.5 dB	15 dB
+99	EQ Low Mode	0.0000	Shelf	Shelf	Shelf	High Pass	High Pass	High Pass
+100	EQ Low Resonance	0.3163	10.0046%	0%	6.25%	25%	56.25%	100%
+101	EQ Switch	0.0000	Off	Off	Off	On	On	On
+102	Filter 1 Blend	0.0000	0	0	0.5	1	1.5	2
+103	Filter 1 Comb Blend Offset	0.5000	42 semitones	0 semitones	21 semitones	42 semitones	63 semitones	84 semitones
+104	Filter 1 Cutoff	0.4062	0 semitones	-52 semitones	-20 semitones	12 semitones	44 semitones	76 semitones
+105	Filter 1 Drive	0.0000	0dB	0dB	5dB	10dB	15dB	20dB
+106	Filter 1 FILTER Input	0.0000	Off	Off	Off	On	On	On
+107	Filter 1 Formant Resonance	0.7857	85%	30%	47.5%	65%	82.5%	100%
+108	Filter 1 Formant Transpose	0.5000	0	-12	-6	0	6	12
+109	Filter 1 Formant X	0.5000	0.5	0	0.25	0.5	0.75	1
+110	Filter 1 Formant Y	0.5000	0.5	0	0.25	0.5	0.75	1
+111	Filter 1 Key Track	0.5000	0%	-100%	-50%	0%	50%	100%
+112	Filter 1 Mix	1.0000	100%	0%	25%	50%	75%	100%
+113	Filter 1 Model	0.0000	Analog	Analog	Ladder	Diode	Formant	Phaser
+114	Filter 1 Switch	0.0000	Off	Off	Off	On	On	On
+115	Filter 1 Resonance	0.5000	50%	0%	25%	50%	75%	100%
+116	Filter 1 Style	0.0000	12dB	12dB	Notch Blend	B/P/N	0.75	1.00
+117	Filter 2 Blend	0.0000	0	0	0.5	1	1.5	2
+118	Filter 2 Comb Blend Offset	0.5000	42 semitones	0 semitones	21 semitones	42 semitones	63 semitones	84 semitones
+119	Filter 2 Cutoff	0.4062	0 semitones	-52 semitones	-20 semitones	12 semitones	44 semitones	76 semitones
+120	Filter 2 Drive	0.0000	0dB	0dB	5dB	10dB	15dB	20dB
+121	Filter 2 FILTER Input	0.0000	Off	Off	Off	On	On	On
+122	Filter 2 Formant Resonance	0.7857	85%	30%	47.5%	65%	82.5%	100%
+123	Filter 2 Formant Transpose	0.5000	0	-12	-6	0	6	12
+124	Filter 2 Formant X	0.5000	0.5	0	0.25	0.5	0.75	1
+125	Filter 2 Formant Y	0.5000	0.5	0	0.25	0.5	0.75	1
+126	Filter 2 Key Track	0.5000	0%	-100%	-50%	0%	50%	100%
+127	Filter 2 Mix	1.0000	100%	0%	25%	50%	75%	100%
+128	Filter 2 Model	0.0000	Analog	Analog	Ladder	Diode	Formant	Phaser
+129	Filter 2 Switch	0.0000	Off	Off	Off	On	On	On
+130	Filter 2 Resonance	0.5000	50%	0%	25%	50%	75%	100%
+131	Filter 2 Style	0.0000	12dB	12dB	Notch Blend	B/P/N	0.75	1.00
+132	Filter fx Blend	0.0000	0	0	0.5	1	1.5	2
+133	Filter fx Comb Blend Offset	0.5000	42 semitones	0 semitones	21 semitones	42 semitones	63 semitones	84 semitones
+134	Filter fx Cutoff	0.4062	0 semitones	-52 semitones	-20 semitones	12 semitones	44 semitones	76 semitones
+135	Filter fx Drive	0.0000	0dB	0dB	5dB	10dB	15dB	20dB
+136	Filter fx Formant Resonance	0.7857	85%	30%	47.5%	65%	82.5%	100%
+137	Filter fx Formant Transpose	0.5000	0	-12	-6	0	6	12
+138	Filter fx Formant X	0.5000	0.5	0	0.25	0.5	0.75	1
+139	Filter fx Formant Y	0.5000	0.5	0	0.25	0.5	0.75	1
+140	Filter fx Key Track	0.5000	0%	-100%	-50%	0%	50%	100%
+141	Filter fx Mix	1.0000	100%	0%	25%	50%	75%	100%
+142	Filter fx Model	0.0000	Analog	Analog	Ladder	Diode	Formant	Phaser
+143	Filter fx Switch	0.0000	Off	Off	Off	On	On	On
+144	Filter fx Resonance	0.5000	50%	0%	25%	50%	75%	100%
+145	Filter fx Style	0.0000	12dB	12dB	Notch Blend	B/P/N	0.75	1.00
+146	Flanger Mix	1.0000	100%	0%	25%	50%	75%	100%
+147	Flanger Feedback	0.7500	50%	-100%	-50%	0%	50%	100%
+148	Flanger Frequency	1.0000	0.25 s	32 s	9.51366 s	2.82843 s	0.840896 s	0.25 s
+149	Flanger Mod Depth	0.5000	50%	0%	25%	50%	75%	100%
+150	Flanger Switch	0.0000	Off	Off	Off	On	On	On
+151	Flanger Phase Offset	0.3333	120	0	90	180	270	360
+152	Flanger Sync	0.3333	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Dotted	Tempo Triplets
+153	Flanger Tempo	0.4000	4/1	Freeze	8/1	2/1	1/4	1/16
+154	Legato	0.0000	Off	Off	Off	On	On	On
+155	LFO 1 Delay	0.0000	0 secs	0 secs	1 secs	2 secs	3 secs	4 secs
+156	LFO 1 Fade In	0.0000	0 secs	0 secs	2 secs	4 secs	6 secs	8 secs
+157	LFO 1 Frequency	0.5000	0.5 secs	128 secs	8 secs	0.5 secs	0.03125 secs	0.00195312 secs
+158	LFO 1 Phase	0.0000	0	0	0.25	0.5	0.75	1
+159	LFO 1 Sync	0.2500	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Triplets	Keytrack
+160	LFO 1 Sync Type	0.0000	Trigger	Trigger	Envelope	Sustain Envelope	Loop Hold	Point Cycle
+161	LFO 1 Tempo	0.5833	1/2	Freeze	8/1	1/1	1/8	1/64
+162	LFO 2 Delay	0.0000	0 secs	0 secs	1 secs	2 secs	3 secs	4 secs
+163	LFO 2 Fade In	0.0000	0 secs	0 secs	2 secs	4 secs	6 secs	8 secs
+164	LFO 2 Frequency	0.5000	0.5 secs	128 secs	8 secs	0.5 secs	0.03125 secs	0.00195312 secs
+165	LFO 2 Phase	0.0000	0	0	0.25	0.5	0.75	1
+166	LFO 2 Sync	0.2500	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Triplets	Keytrack
+167	LFO 2 Sync Type	0.0000	Trigger	Trigger	Envelope	Sustain Envelope	Loop Hold	Point Cycle
+168	LFO 2 Tempo	0.5833	1/2	Freeze	8/1	1/1	1/8	1/64
+169	LFO 3 Delay	0.0000	0 secs	0 secs	1 secs	2 secs	3 secs	4 secs
+170	LFO 3 Fade In	0.0000	0 secs	0 secs	2 secs	4 secs	6 secs	8 secs
+171	LFO 3 Frequency	0.5000	0.5 secs	128 secs	8 secs	0.5 secs	0.03125 secs	0.00195312 secs
+172	LFO 3 Phase	0.0000	0	0	0.25	0.5	0.75	1
+173	LFO 3 Sync	0.2500	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Triplets	Keytrack
+174	LFO 3 Sync Type	0.0000	Trigger	Trigger	Envelope	Sustain Envelope	Loop Hold	Point Cycle
+175	LFO 3 Tempo	0.5833	1/2	Freeze	8/1	1/1	1/8	1/64
+176	LFO 4 Delay	0.0000	0 secs	0 secs	1 secs	2 secs	3 secs	4 secs
+177	LFO 4 Fade In	0.0000	0 secs	0 secs	2 secs	4 secs	6 secs	8 secs
+178	LFO 4 Frequency	0.5000	0.5 secs	128 secs	8 secs	0.5 secs	0.03125 secs	0.00195312 secs
+179	LFO 4 Phase	0.0000	0	0	0.25	0.5	0.75	1
+180	LFO 4 Sync	0.2500	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Triplets	Keytrack
+181	LFO 4 Sync Type	0.0000	Trigger	Trigger	Envelope	Sustain Envelope	Loop Hold	Point Cycle
+182	LFO 4 Tempo	0.5833	1/2	Freeze	8/1	1/1	1/8	1/64
+183	LFO 5 Delay	0.0000	0 secs	0 secs	1 secs	2 secs	3 secs	4 secs
+184	LFO 5 Fade In	0.0000	0 secs	0 secs	2 secs	4 secs	6 secs	8 secs
+185	LFO 5 Frequency	0.5000	0.5 secs	128 secs	8 secs	0.5 secs	0.03125 secs	0.00195312 secs
+186	LFO 5 Phase	0.0000	0	0	0.25	0.5	0.75	1
+187	LFO 5 Sync	0.2500	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Triplets	Keytrack
+188	LFO 5 Sync Type	0.0000	Trigger	Trigger	Envelope	Sustain Envelope	Loop Hold	Point Cycle
+189	LFO 5 Tempo	0.5833	1/2	Freeze	8/1	1/1	1/8	1/64
+190	LFO 6 Delay	0.0000	0 secs	0 secs	1 secs	2 secs	3 secs	4 secs
+191	LFO 6 Fade In	0.0000	0 secs	0 secs	2 secs	4 secs	6 secs	8 secs
+192	LFO 6 Frequency	0.5000	0.5 secs	128 secs	8 secs	0.5 secs	0.03125 secs	0.00195312 secs
+193	LFO 6 Phase	0.0000	0	0	0.25	0.5	0.75	1
+194	LFO 6 Sync	0.2500	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Triplets	Keytrack
+195	LFO 6 Sync Type	0.0000	Trigger	Trigger	Envelope	Sustain Envelope	Loop Hold	Point Cycle
+196	LFO 6 Tempo	0.5833	1/2	Freeze	8/1	1/1	1/8	1/64
+197	LFO 7 Delay	0.0000	0 secs	0 secs	1 secs	2 secs	3 secs	4 secs
+198	LFO 7 Fade In	0.0000	0 secs	0 secs	2 secs	4 secs	6 secs	8 secs
+199	LFO 7 Frequency	0.5000	0.5 secs	128 secs	8 secs	0.5 secs	0.03125 secs	0.00195312 secs
+200	LFO 7 Phase	0.0000	0	0	0.25	0.5	0.75	1
+201	LFO 7 Sync	0.2500	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Triplets	Keytrack
+202	LFO 7 Sync Type	0.0000	Trigger	Trigger	Envelope	Sustain Envelope	Loop Hold	Point Cycle
+203	LFO 7 Tempo	0.5833	1/2	Freeze	8/1	1/1	1/8	1/64
+204	LFO 8 Delay	0.0000	0 secs	0 secs	1 secs	2 secs	3 secs	4 secs
+205	LFO 8 Fade In	0.0000	0 secs	0 secs	2 secs	4 secs	6 secs	8 secs
+206	LFO 8 Frequency	0.5000	0.5 secs	128 secs	8 secs	0.5 secs	0.03125 secs	0.00195312 secs
+207	LFO 8 Phase	0.0000	0	0	0.25	0.5	0.75	1
+208	LFO 8 Sync	0.2500	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Triplets	Keytrack
+209	LFO 8 Sync Type	0.0000	Trigger	Trigger	Envelope	Sustain Envelope	Loop Hold	Point Cycle
+210	LFO 8 Tempo	0.5833	1/2	Freeze	8/1	1/1	1/8	1/64
+211	Macro 1	0.0000	0	0	0.25	0.5	0.75	1
+212	Macro 2	0.0000	0	0	0.25	0.5	0.75	1
+213	Macro 3	0.0000	0	0	0.25	0.5	0.75	1
+214	Macro 4	0.0000	0	0	0.25	0.5	0.75	1
+215	Modulation 10 Amount	0.5000	0	-1	-0.5	0	0.5	1
+216	Modulation 10 Bipolar	0.0000	Off	Off	Off	On	On	On
+217	Modulation 10 Bypass	0.0000	Off	Off	Off	On	On	On
+218	Modulation 10 Power	0.5000	0	-10	-5	0	5	10
+219	Modulation 10 Stereo	0.0000	Off	Off	Off	On	On	On
+220	Modulation 11 Amount	0.5000	0	-1	-0.5	0	0.5	1
+221	Modulation 11 Bipolar	0.0000	Off	Off	Off	On	On	On
+222	Modulation 11 Bypass	0.0000	Off	Off	Off	On	On	On
+223	Modulation 11 Power	0.5000	0	-10	-5	0	5	10
+224	Modulation 11 Stereo	0.0000	Off	Off	Off	On	On	On
+225	Modulation 12 Amount	0.5000	0	-1	-0.5	0	0.5	1
+226	Modulation 12 Bipolar	0.0000	Off	Off	Off	On	On	On
+227	Modulation 12 Bypass	0.0000	Off	Off	Off	On	On	On
+228	Modulation 12 Power	0.5000	0	-10	-5	0	5	10
+229	Modulation 12 Stereo	0.0000	Off	Off	Off	On	On	On
+230	Modulation 13 Amount	0.5000	0	-1	-0.5	0	0.5	1
+231	Modulation 13 Bipolar	0.0000	Off	Off	Off	On	On	On
+232	Modulation 13 Bypass	0.0000	Off	Off	Off	On	On	On
+233	Modulation 13 Power	0.5000	0	-10	-5	0	5	10
+234	Modulation 13 Stereo	0.0000	Off	Off	Off	On	On	On
+235	Modulation 14 Amount	0.5000	0	-1	-0.5	0	0.5	1
+236	Modulation 14 Bipolar	0.0000	Off	Off	Off	On	On	On
+237	Modulation 14 Bypass	0.0000	Off	Off	Off	On	On	On
+238	Modulation 14 Power	0.5000	0	-10	-5	0	5	10
+239	Modulation 14 Stereo	0.0000	Off	Off	Off	On	On	On
+240	Modulation 15 Amount	0.5000	0	-1	-0.5	0	0.5	1
+241	Modulation 15 Bipolar	0.0000	Off	Off	Off	On	On	On
+242	Modulation 15 Bypass	0.0000	Off	Off	Off	On	On	On
+243	Modulation 15 Power	0.5000	0	-10	-5	0	5	10
+244	Modulation 15 Stereo	0.0000	Off	Off	Off	On	On	On
+245	Modulation 16 Amount	0.5000	0	-1	-0.5	0	0.5	1
+246	Modulation 16 Bipolar	0.0000	Off	Off	Off	On	On	On
+247	Modulation 16 Bypass	0.0000	Off	Off	Off	On	On	On
+248	Modulation 16 Power	0.5000	0	-10	-5	0	5	10
+249	Modulation 16 Stereo	0.0000	Off	Off	Off	On	On	On
+250	Modulation 17 Amount	0.5000	0	-1	-0.5	0	0.5	1
+251	Modulation 17 Bipolar	0.0000	Off	Off	Off	On	On	On
+252	Modulation 17 Bypass	0.0000	Off	Off	Off	On	On	On
+253	Modulation 17 Power	0.5000	0	-10	-5	0	5	10
+254	Modulation 17 Stereo	0.0000	Off	Off	Off	On	On	On
+255	Modulation 18 Amount	0.5000	0	-1	-0.5	0	0.5	1
+256	Modulation 18 Bipolar	0.0000	Off	Off	Off	On	On	On
+257	Modulation 18 Bypass	0.0000	Off	Off	Off	On	On	On
+258	Modulation 18 Power	0.5000	0	-10	-5	0	5	10
+259	Modulation 18 Stereo	0.0000	Off	Off	Off	On	On	On
+260	Modulation 19 Amount	0.5000	0	-1	-0.5	0	0.5	1
+261	Modulation 19 Bipolar	0.0000	Off	Off	Off	On	On	On
+262	Modulation 19 Bypass	0.0000	Off	Off	Off	On	On	On
+263	Modulation 19 Power	0.5000	0	-10	-5	0	5	10
+264	Modulation 19 Stereo	0.0000	Off	Off	Off	On	On	On
+265	Modulation 1 Amount	0.5000	0	-1	-0.5	0	0.5	1
+266	Modulation 1 Bipolar	0.0000	Off	Off	Off	On	On	On
+267	Modulation 1 Bypass	0.0000	Off	Off	Off	On	On	On
+268	Modulation 1 Power	0.5000	0	-10	-5	0	5	10
+269	Modulation 1 Stereo	0.0000	Off	Off	Off	On	On	On
+270	Modulation 20 Amount	0.5000	0	-1	-0.5	0	0.5	1
+271	Modulation 20 Bipolar	0.0000	Off	Off	Off	On	On	On
+272	Modulation 20 Bypass	0.0000	Off	Off	Off	On	On	On
+273	Modulation 20 Power	0.5000	0	-10	-5	0	5	10
+274	Modulation 20 Stereo	0.0000	Off	Off	Off	On	On	On
+275	Modulation 21 Amount	0.5000	0	-1	-0.5	0	0.5	1
+276	Modulation 21 Bipolar	0.0000	Off	Off	Off	On	On	On
+277	Modulation 21 Bypass	0.0000	Off	Off	Off	On	On	On
+278	Modulation 21 Power	0.5000	0	-10	-5	0	5	10
+279	Modulation 21 Stereo	0.0000	Off	Off	Off	On	On	On
+280	Modulation 22 Amount	0.5000	0	-1	-0.5	0	0.5	1
+281	Modulation 22 Bipolar	0.0000	Off	Off	Off	On	On	On
+282	Modulation 22 Bypass	0.0000	Off	Off	Off	On	On	On
+283	Modulation 22 Power	0.5000	0	-10	-5	0	5	10
+284	Modulation 22 Stereo	0.0000	Off	Off	Off	On	On	On
+285	Modulation 23 Amount	0.5000	0	-1	-0.5	0	0.5	1
+286	Modulation 23 Bipolar	0.0000	Off	Off	Off	On	On	On
+287	Modulation 23 Bypass	0.0000	Off	Off	Off	On	On	On
+288	Modulation 23 Power	0.5000	0	-10	-5	0	5	10
+289	Modulation 23 Stereo	0.0000	Off	Off	Off	On	On	On
+290	Modulation 24 Amount	0.5000	0	-1	-0.5	0	0.5	1
+291	Modulation 24 Bipolar	0.0000	Off	Off	Off	On	On	On
+292	Modulation 24 Bypass	0.0000	Off	Off	Off	On	On	On
+293	Modulation 24 Power	0.5000	0	-10	-5	0	5	10
+294	Modulation 24 Stereo	0.0000	Off	Off	Off	On	On	On
+295	Modulation 25 Amount	0.5000	0	-1	-0.5	0	0.5	1
+296	Modulation 25 Bipolar	0.0000	Off	Off	Off	On	On	On
+297	Modulation 25 Bypass	0.0000	Off	Off	Off	On	On	On
+298	Modulation 25 Power	0.5000	0	-10	-5	0	5	10
+299	Modulation 25 Stereo	0.0000	Off	Off	Off	On	On	On
+300	Modulation 26 Amount	0.5000	0	-1	-0.5	0	0.5	1
+301	Modulation 26 Bipolar	0.0000	Off	Off	Off	On	On	On
+302	Modulation 26 Bypass	0.0000	Off	Off	Off	On	On	On
+303	Modulation 26 Power	0.5000	0	-10	-5	0	5	10
+304	Modulation 26 Stereo	0.0000	Off	Off	Off	On	On	On
+305	Modulation 27 Amount	0.5000	0	-1	-0.5	0	0.5	1
+306	Modulation 27 Bipolar	0.0000	Off	Off	Off	On	On	On
+307	Modulation 27 Bypass	0.0000	Off	Off	Off	On	On	On
+308	Modulation 27 Power	0.5000	0	-10	-5	0	5	10
+309	Modulation 27 Stereo	0.0000	Off	Off	Off	On	On	On
+310	Modulation 28 Amount	0.5000	0	-1	-0.5	0	0.5	1
+311	Modulation 28 Bipolar	0.0000	Off	Off	Off	On	On	On
+312	Modulation 28 Bypass	0.0000	Off	Off	Off	On	On	On
+313	Modulation 28 Power	0.5000	0	-10	-5	0	5	10
+314	Modulation 28 Stereo	0.0000	Off	Off	Off	On	On	On
+315	Modulation 29 Amount	0.5000	0	-1	-0.5	0	0.5	1
+316	Modulation 29 Bipolar	0.0000	Off	Off	Off	On	On	On
+317	Modulation 29 Bypass	0.0000	Off	Off	Off	On	On	On
+318	Modulation 29 Power	0.5000	0	-10	-5	0	5	10
+319	Modulation 29 Stereo	0.0000	Off	Off	Off	On	On	On
+320	Modulation 2 Amount	0.5000	0	-1	-0.5	0	0.5	1
+321	Modulation 2 Bipolar	0.0000	Off	Off	Off	On	On	On
+322	Modulation 2 Bypass	0.0000	Off	Off	Off	On	On	On
+323	Modulation 2 Power	0.5000	0	-10	-5	0	5	10
+324	Modulation 2 Stereo	0.0000	Off	Off	Off	On	On	On
+325	Modulation 30 Amount	0.5000	0	-1	-0.5	0	0.5	1
+326	Modulation 30 Bipolar	0.0000	Off	Off	Off	On	On	On
+327	Modulation 30 Bypass	0.0000	Off	Off	Off	On	On	On
+328	Modulation 30 Power	0.5000	0	-10	-5	0	5	10
+329	Modulation 30 Stereo	0.0000	Off	Off	Off	On	On	On
+330	Modulation 31 Amount	0.5000	0	-1	-0.5	0	0.5	1
+331	Modulation 31 Bipolar	0.0000	Off	Off	Off	On	On	On
+332	Modulation 31 Bypass	0.0000	Off	Off	Off	On	On	On
+333	Modulation 31 Power	0.5000	0	-10	-5	0	5	10
+334	Modulation 31 Stereo	0.0000	Off	Off	Off	On	On	On
+335	Modulation 32 Amount	0.5000	0	-1	-0.5	0	0.5	1
+336	Modulation 32 Bipolar	0.0000	Off	Off	Off	On	On	On
+337	Modulation 32 Bypass	0.0000	Off	Off	Off	On	On	On
+338	Modulation 32 Power	0.5000	0	-10	-5	0	5	10
+339	Modulation 32 Stereo	0.0000	Off	Off	Off	On	On	On
+340	Modulation 3 Amount	0.5000	0	-1	-0.5	0	0.5	1
+341	Modulation 3 Bipolar	0.0000	Off	Off	Off	On	On	On
+342	Modulation 3 Bypass	0.0000	Off	Off	Off	On	On	On
+343	Modulation 3 Power	0.5000	0	-10	-5	0	5	10
+344	Modulation 3 Stereo	0.0000	Off	Off	Off	On	On	On
+345	Modulation 4 Amount	0.5000	0	-1	-0.5	0	0.5	1
+346	Modulation 4 Bipolar	0.0000	Off	Off	Off	On	On	On
+347	Modulation 4 Bypass	0.0000	Off	Off	Off	On	On	On
+348	Modulation 4 Power	0.5000	0	-10	-5	0	5	10
+349	Modulation 4 Stereo	0.0000	Off	Off	Off	On	On	On
+350	Modulation 5 Amount	0.5000	0	-1	-0.5	0	0.5	1
+351	Modulation 5 Bipolar	0.0000	Off	Off	Off	On	On	On
+352	Modulation 5 Bypass	0.0000	Off	Off	Off	On	On	On
+353	Modulation 5 Power	0.5000	0	-10	-5	0	5	10
+354	Modulation 5 Stereo	0.0000	Off	Off	Off	On	On	On
+355	Modulation 6 Amount	0.5000	0	-1	-0.5	0	0.5	1
+356	Modulation 6 Bipolar	0.0000	Off	Off	Off	On	On	On
+357	Modulation 6 Bypass	0.0000	Off	Off	Off	On	On	On
+358	Modulation 6 Power	0.5000	0	-10	-5	0	5	10
+359	Modulation 6 Stereo	0.0000	Off	Off	Off	On	On	On
+360	Modulation 7 Amount	0.5000	0	-1	-0.5	0	0.5	1
+361	Modulation 7 Bipolar	0.0000	Off	Off	Off	On	On	On
+362	Modulation 7 Bypass	0.0000	Off	Off	Off	On	On	On
+363	Modulation 7 Power	0.5000	0	-10	-5	0	5	10
+364	Modulation 7 Stereo	0.0000	Off	Off	Off	On	On	On
+365	Modulation 8 Amount	0.5000	0	-1	-0.5	0	0.5	1
+366	Modulation 8 Bipolar	0.0000	Off	Off	Off	On	On	On
+367	Modulation 8 Bypass	0.0000	Off	Off	Off	On	On	On
+368	Modulation 8 Power	0.5000	0	-10	-5	0	5	10
+369	Modulation 8 Stereo	0.0000	Off	Off	Off	On	On	On
+370	Modulation 9 Amount	0.5000	0	-1	-0.5	0	0.5	1
+371	Modulation 9 Bipolar	0.0000	Off	Off	Off	On	On	On
+372	Modulation 9 Bypass	0.0000	Off	Off	Off	On	On	On
+373	Modulation 9 Power	0.5000	0	-10	-5	0	5	10
+374	Modulation 9 Stereo	0.0000	Off	Off	Off	On	On	On
+375	Oscillator 1 Detune Power	0.6500	1.5	-5	-2.5	0	2.5	5
+376	Oscillator 1 Detune Range	0.0417	2	0	12	24	36	48
+377	Oscillator 1 Distortion Amount	0.5000	50%	0%	25%	50%	75%	100%
+378	Oscillator 1 Distortion Phase	0.5000	180	0	90	180	270	360
+379	Oscillator 1 Distortion Spread	0.5000	0%	-100%	-50%	0%	50%	100%
+380	Oscillator 1 Distortion Type	0.0000	None	None	Quantize	Pulse	FM <- Sample	RM <- Sample
+381	Oscillator 1 Unison Frame Spread	0.5000	0	-128	-64	0	64	128
+382	Oscillator 1 Level	0.7071	0.5	0	0.0625	0.25	0.5625	1
+383	Oscillator 1 Midi Track	1.0000	On	Off	Off	On	On	On
+384	Oscillator 1 Switch	1.0000	On	Off	Off	On	On	On
+385	Oscillator 1 Pan	0.5000	0%	-100%	-50%	0%	50%	100%
+386	Oscillator 1 Phase	0.5000	180	0	90	180	270	360
+387	Oscillator 1 Phase Randomization	1.0000	100%	0%	25%	50%	75%	100%
+388	Oscillator 1 Smooth Interpolation	0.0000	Off	Off	Off	On	On	On
+389	Oscillator 1 Stack Style	0.0000	Unison	Unison	Octave	Power Chord	Minor Chord	Sub Harmonics
+390	Oscillator 1 Stereo Spread	1.0000	100%	0%	25%	50%	75%	100%
+391	Oscillator 1 Transpose	0.5000	0	-48	-24	0	24	48
+392	Oscillator 1 Transpose Quantize	0.0000	0	0	2048	4096	6143	8191
+393	Oscillator 1 Tune	0.5000	0	-100	-50	0	50	100
+394	Oscillator 1 Blend	0.8000	80%	0%	25%	50%	75%	100%
+395	Oscillator 1 Unison Detune	0.4472	20%	0%	6.25%	25%	56.25%	100%
+396	Oscillator 1 Unison Voices	0.0000	1v	1v	5v	9v	12v	16v
+397	Oscillator 1 Wave Frame	0.0000	0	0	64	128	192	256
+398	Oscillator 2 Detune Power	0.6500	1.5	-5	-2.5	0	2.5	5
+399	Oscillator 2 Detune Range	0.0417	2	0	12	24	36	48
+400	Oscillator 2 Distortion Amount	0.5000	50%	0%	25%	50%	75%	100%
+401	Oscillator 2 Distortion Phase	0.5000	180	0	90	180	270	360
+402	Oscillator 2 Distortion Spread	0.5000	0%	-100%	-50%	0%	50%	100%
+403	Oscillator 2 Distortion Type	0.0000	None	None	Quantize	Pulse	FM <- Sample	RM <- Sample
+404	Oscillator 2 Unison Frame Spread	0.5000	0	-128	-64	0	64	128
+405	Oscillator 2 Level	0.7071	0.5	0	0.0625	0.25	0.5625	1
+406	Oscillator 2 Midi Track	1.0000	On	Off	Off	On	On	On
+407	Oscillator 2 Switch	0.0000	Off	Off	Off	On	On	On
+408	Oscillator 2 Pan	0.5000	0%	-100%	-50%	0%	50%	100%
+409	Oscillator 2 Phase	0.5000	180	0	90	180	270	360
+410	Oscillator 2 Phase Randomization	1.0000	100%	0%	25%	50%	75%	100%
+411	Oscillator 2 Smooth Interpolation	0.0000	Off	Off	Off	On	On	On
+412	Oscillator 2 Stack Style	0.0000	Unison	Unison	Octave	Power Chord	Minor Chord	Sub Harmonics
+413	Oscillator 2 Stereo Spread	1.0000	100%	0%	25%	50%	75%	100%
+414	Oscillator 2 Transpose	0.5000	0	-48	-24	0	24	48
+415	Oscillator 2 Transpose Quantize	0.0000	0	0	2048	4096	6143	8191
+416	Oscillator 2 Tune	0.5000	0	-100	-50	0	50	100
+417	Oscillator 2 Blend	0.8000	80%	0%	25%	50%	75%	100%
+418	Oscillator 2 Unison Detune	0.4472	20%	0%	6.25%	25%	56.25%	100%
+419	Oscillator 2 Unison Voices	0.0000	1v	1v	5v	9v	12v	16v
+420	Oscillator 2 Wave Frame	0.0000	0	0	64	128	192	256
+421	Oversampling	0.3333	2x	1x	2x	4x	4x	8x
+422	Phaser Center	0.5625	80 semitones	8 semitones	40 semitones	72 semitones	104 semitones	136 semitones
+423	Phaser Mix	1.0000	100%	0%	25%	50%	75%	100%
+424	Phaser Feedback	0.5000	50%	0%	25%	50%	75%	100%
+425	Phaser Frequency	0.2857	8 s	32 s	9.51366 s	2.82843 s	0.840896 s	0.25 s
+426	Phaser Mod Depth	0.5000	24 semitones	0 semitones	12 semitones	24 semitones	36 semitones	48 semitones
+427	Phaser Switch	0.0000	Off	Off	Off	On	On	On
+428	Phaser Phase Offset	0.3333	120	0	90	180	270	360
+429	Phaser Sync	0.3333	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Dotted	Tempo Triplets
+430	Phaser Tempo	0.3000	8/1	Freeze	8/1	2/1	1/4	1/16
+431	Pitch Bend Range	0.0417	2 semitones	0 semitones	12 semitones	24 semitones	36 semitones	48 semitones
+432	Polyphony	0.2258	8 voices	1 voices	9 voices	17 voices	24 voices	32 voices
+433	Portamento Force	0.0000	Off	Off	Off	On	On	On
+434	Portamento Scale	0.0000	Off	Off	Off	On	On	On
+435	Portamento Slope	0.5000	0	-8	-4	0	4	8
+436	Portamento Time	0.0000	0.000976562 secs	0.000976562 secs	0.0110485 secs	0.125 secs	1.41421 secs	16 secs
+437	Reverb Chorus Amount	0.2236	5.00001%	0%	6.25%	25%	56.25%	100%
+438	Reverb Chorus Frequency	0.5455	0.25 Hz	0.00390625 Hz	0.026278 Hz	0.176777 Hz	1.18921 Hz	8 Hz
+439	Reverb Decay Time	0.5000	1 secs	0.015625 secs	0.125 secs	1 secs	8 secs	64 secs
+440	Reverb Mix	0.2500	25%	0%	25%	50%	75%	100%
+441	Reverb High Cutoff	0.7031	90 semitones	0 semitones	32 semitones	64 semitones	96 semitones	128 semitones
+442	Reverb High Gain	0.8333	-1 dB	-6 dB	-4.5 dB	-3 dB	-1.5 dB	0 dB
+443	Reverb Low Cutoff	0.0000	0 semitones	0 semitones	32 semitones	64 semitones	96 semitones	128 semitones
+444	Reverb Low Gain	1.0000	0 dB	-6 dB	-4.5 dB	-3 dB	-1.5 dB	0 dB
+445	Reverb Switch	0.0000	Off	Off	Off	On	On	On
+446	Reverb Pre High Cutoff	0.8594	110 semitones	0 semitones	32 semitones	64 semitones	96 semitones	128 semitones
+447	Reverb Pre Low Cutoff	0.0000	0 semitones	0 semitones	32 semitones	64 semitones	96 semitones	128 semitones
+448	Sample Keytrack	0.0000	Off	Off	Off	On	On	On
+449	Sample Level	0.7071	0.5	0	0.0625	0.25	0.5625	1
+450	Sample Loop	1.0000	On	Off	Off	On	On	On
+451	Sample Switch	0.0000	Off	Off	Off	On	On	On
+452	Sample Pan	0.5000	0%	-100%	-50%	0%	50%	100%
+453	Sample Random Phase	0.0000	Off	Off	Off	On	On	On
+454	Sample Transpose	0.5000	0	-48	-24	0	24	48
+455	Sample Transpose Quantize	0.0000	0	0	2048	4096	6143	8191
+456	Sample Tune	0.5000	0	-100	-50	0	50	100
+457	Stereo Routing	1.0000	100%	0%	25%	50%	75%	100%
+458	Velocity Track	0.5000	0%	-100%	-50%	0%	50%	100%
+459	Voice Amplitude	1.0000	1	0	0.25	0.5	0.75	1
+460	Voice Priority	1.0000	Round Robin	Newest	Oldest	Highest	Lowest	Round Robin
+461	Voice Tune	0.5000	0 c	-100 c	-50 c	0 c	50 c	100 c
+462	Volume	0.7397	-6.02dB	-80dB	-36.99dB	-19.1747dB	-5.50449dB	6.02dB
+463	Mod Wheel	0.0000	0	0	0.25	0.5	0.75	1
+464	Pitch Wheel	0.5000	0	-1	-0.5	0	0.5	1
+465	Random LFO 1 Frequency	0.5000	0.5 secs	128 secs	8 secs	0.5 secs	0.03125 secs	0.00195312 secs
+466	Random LFO 1 Stereo	0.0000	Off	Off	Off	On	On	On
+467	Random LFO 1 Style	0.0000	Perlin	Perlin	Sample & Hold	Sine Interpolate	Sine Interpolate	Lorenz Attractor
+468	Random LFO 1 Sync	0.2500	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Triplets	Keytrack
+469	Random LFO 1 Tempo	0.6667	1/4	Freeze	8/1	1/1	1/8	1/64
+470	Random LFO 2 Frequency	0.5000	0.5 secs	128 secs	8 secs	0.5 secs	0.03125 secs	0.00195312 secs
+471	Random LFO 2 Stereo	0.0000	Off	Off	Off	On	On	On
+472	Random LFO 2 Style	0.0000	Perlin	Perlin	Sample & Hold	Sine Interpolate	Sine Interpolate	Lorenz Attractor
+473	Random LFO 2 Sync	0.2500	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Triplets	Keytrack
+474	Random LFO 2 Tempo	0.6667	1/4	Freeze	8/1	1/1	1/8	1/64
+475	Random LFO 3 Frequency	0.5000	0.5 secs	128 secs	8 secs	0.5 secs	0.03125 secs	0.00195312 secs
+476	Random LFO 3 Stereo	0.0000	Off	Off	Off	On	On	On
+477	Random LFO 3 Style	0.0000	Perlin	Perlin	Sample & Hold	Sine Interpolate	Sine Interpolate	Lorenz Attractor
+478	Random LFO 3 Sync	0.2500	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Triplets	Keytrack
+479	Random LFO 3 Tempo	0.6667	1/4	Freeze	8/1	1/1	1/8	1/64
+480	Random LFO 4 Frequency	0.5000	0.5 secs	128 secs	8 secs	0.5 secs	0.03125 secs	0.00195312 secs
+481	Random LFO 4 Stereo	0.0000	Off	Off	Off	On	On	On
+482	Random LFO 4 Style	0.0000	Perlin	Perlin	Sample & Hold	Sine Interpolate	Sine Interpolate	Lorenz Attractor
+483	Random LFO 4 Sync	0.2500	Tempo	Seconds	Tempo	Tempo Dotted	Tempo Triplets	Keytrack
+484	Random LFO 4 Tempo	0.6667	1/4	Freeze	8/1	1/1	1/8	1/64
+485	Oscillator 1 View 2D	0.5000	On	Off	On	On	env	env
+486	Oscillator 2 View 2D	0.5000	On	Off	On	On	env	env
+487	LFO 1 Stereo	0.5000	0	-0.5	-0.25	0	0.25	0.5
+488	LFO 2 Stereo	0.5000	0	-0.5	-0.25	0	0.25	0.5
+489	LFO 3 Stereo	0.5000	0	-0.5	-0.25	0	0.25	0.5
+490	LFO 4 Stereo	0.5000	0	-0.5	-0.25	0	0.25	0.5
+491	LFO 5 Stereo	0.5000	0	-0.5	-0.25	0	0.25	0.5
+492	LFO 6 Stereo	0.5000	0	-0.5	-0.25	0	0.25	0.5
+493	LFO 7 Stereo	0.5000	0	-0.5	-0.25	0	0.25	0.5
+494	LFO 8 Stereo	0.5000	0	-0.5	-0.25	0	0.25	0.5
+495	Oscillator 1 Frequency Morph Amount	0.5000	50%	50% [landed 0.500]	50% [landed 0.500]	50%	75%	100%
+496	Oscillator 1 Frequency Morph Spread	0.5000	0%	-99.8%	-49.8%	0%	50%	100%
+497	Oscillator 1 Frequency Morph Type	0.0000	None	None	Inharmonic Stretch	High Pass	Data Compress	Spectral Contrast
+498	Oscillator 2 Frequency Morph Amount	0.5000	50%	0.1%	25.1%	50%	75%	100%
+499	Oscillator 2 Frequency Morph Spread	0.5000	0%	-99.8%	-49.8%	0%	50%	100%
+500	Oscillator 2 Frequency Morph Type	0.0000	None	None	Inharmonic Stretch	High Pass	Data Compress	Spectral Contrast
+501	Oscillator 1 Destination	0.0000	FILTER 1	FILTER 1	DIRECT OUT	DELAY	FLANGER	Shelf
+502	Oscillator 1 Spectral Unison	1.0000	On	Off	Off	On	On	On
+503	Oscillator 2 Destination	0.0714	FILTER 2	FILTER 1	DIRECT OUT	DELAY	FLANGER	Shelf
+504	Oscillator 2 Spectral Unison	1.0000	On	Off	Off	On	On	On
+505	Oscillator 3 Destination	0.2143	EFFECTS	FILTER 1	DIRECT OUT	DELAY	FLANGER	Shelf
+506	Oscillator 3 Detune Power	0.6500	1.5	-4.99	-2.49	0	2.5	5
+507	Oscillator 3 Detune Range	0.0417	2	0.048	12.048	24	36	48
+508	Oscillator 3 Distortion Amount	0.5000	50%	0.1%	25.1%	50%	75%	100%
+509	Oscillator 3 Distortion Phase	0.5000	180	0.36	90.36	180	270	360
+510	Oscillator 3 Distortion Spread	0.5000	0%	-99.8%	-49.8%	0%	50%	100%
+511	Oscillator 3 Distortion Type	0.0000	None	None	Quantize	Pulse	FM <- Sample	RM <- Sample
+512	Oscillator 3 Unison Frame Spread	0.5000	0	-127.744	-63.744	0	64	128
+513	Oscillator 3 Level	0.7071	0.5	1e-06	0.063001	0.25	0.5625	1
+514	Oscillator 3 Midi Track	1.0000	On	Off	Off	On	On	On
+515	Oscillator 3 Switch	0.0000	Off	Off	Off	On	On	On
+516	Oscillator 3 Pan	0.5000	0%	-99.8%	-49.8%	0%	50%	100%
+517	Oscillator 3 Phase	0.5000	180	0.36	90.36	180	270	360
+518	Oscillator 3 Phase Randomization	1.0000	100%	0.1%	25.1%	50%	75%	100%
+519	Oscillator 3 Smooth Interpolation	0.0000	Off	Off	Off	On	On	On
+520	Oscillator 3 Frequency Morph Amount	0.5000	50%	0.1%	25.1%	50%	75%	100%
+521	Oscillator 3 Frequency Morph Spread	0.5000	0%	-99.8%	-49.8%	0%	50%	100%
+522	Oscillator 3 Frequency Morph Type	0.0000	None	None	Inharmonic Stretch	High Pass	Data Compress	Spectral Contrast
+523	Oscillator 3 Spectral Unison	1.0000	On	Off	Off	On	On	On
+524	Oscillator 3 Stack Style	0.0000	Unison	Unison	Octave	Power Chord	Minor Chord	Sub Harmonics
+525	Oscillator 3 Stereo Spread	1.0000	100%	0.1%	25.1%	50%	75%	100%
+526	Oscillator 3 Transpose	0.5000	0	-48	-24	0	24	48
+527	Oscillator 3 Transpose Quantize	0.0000	0	8	2056	4096	6143	8191
+528	Oscillator 3 Tune	0.5000	0	-99.8	-49.8	0	50	100
+529	Oscillator 3 Blend	0.8000	80%	0.1%	25.1%	50%	75%	100%
+530	Oscillator 3 Unison Detune	0.4472	20%	0.0001%	6.3001%	25%	56.25%	100%
+531	Oscillator 3 Unison Voices	0.0000	1v	1v	5v	9v	12v	16v
+532	Oscillator 3 View 2D	0.5000	On	Off	On	On	env	env
+533	Oscillator 3 Wave Frame	0.0000	0	0.256	64.256	128	192	256
+534	Sample Destination	0.2143	EFFECTS	FILTER 1	DIRECT OUT	DELAY	FLANGER	Shelf
+535	MPE Enabled	0.0000	Off	Off	Off	On	On	On
+536	Envelope 1 Delay	0.0000	0 secs	4e-12 secs	0.0158765 secs	0.25 secs	1.26562 secs	4 secs
+537	Envelope 2 Delay	0.0000	0 secs	4e-12 secs	0.0158765 secs	0.25 secs	1.26562 secs	4 secs
+538	Envelope 3 Delay	0.0000	0 secs	4e-12 secs	0.0158765 secs	0.25 secs	1.26562 secs	4 secs
+539	Envelope 4 Delay	0.0000	0 secs	4e-12 secs	0.0158765 secs	0.25 secs	1.26562 secs	4 secs
+540	Envelope 5 Delay	0.0000	0 secs	4e-12 secs	0.0158765 secs	0.25 secs	1.26562 secs	4 secs
+541	Envelope 6 Delay	0.0000	0 secs	4e-12 secs	0.0158765 secs	0.25 secs	1.26562 secs	4 secs
+542	Envelope 1 Hold	0.0000	0 secs	4e-12 secs	0.0158765 secs	0.25 secs	1.26562 secs	4 secs
+543	Envelope 2 Hold	0.0000	0 secs	4e-12 secs	0.0158765 secs	0.25 secs	1.26562 secs	4 secs
+544	Envelope 3 Hold	0.0000	0 secs	4e-12 secs	0.0158765 secs	0.25 secs	1.26562 secs	4 secs
+545	Envelope 4 Hold	0.0000	0 secs	4e-12 secs	0.0158765 secs	0.25 secs	1.26562 secs	4 secs
+546	Envelope 5 Hold	0.0000	0 secs	4e-12 secs	0.0158765 secs	0.25 secs	1.26562 secs	4 secs
+547	Envelope 6 Hold	0.0000	0 secs	4e-12 secs	0.0158765 secs	0.25 secs	1.26562 secs	4 secs
+548	Flanger Center	0.4375	64 semitones	8.128 semitones	40.128 semitones	72 semitones	104 semitones	136 semitones
+549	EQ Band Mode	0.0000	Shelf	Shelf	Shelf	Notch	Notch	Notch
+550	Reverb Size	0.5000	50%	0.1%	25.1%	50%	75%	100%
+551	Delay Frequency 2	0.3636	0.25 s	4 s	0.594604 s	0.0883883 s	0.013139 s	0.00195312 s
+552	Delay Sync 2	0.3333	Tempo	Seconds	Tempo [landed 0.333]	Tempo Dotted [landed 0.667]	Tempo Dotted [landed 0.667]	Tempo Triplets
+553	Delay Tempo 2	0.6250	1/8	4/1	1/1	1/4	1/16	1/64
+554	Chorus Voices	1.0000	16	4	8	12	12	16
+555	Phaser Blend	0.5000	1	0.002	0.502	1	1.5	2
+556	Random LFO 1 Sync Type	0.0000	Off	Off	Off	On	On	On
+557	Random LFO 2 Sync Type	0.0000	Off	Off	Off	On	On	On
+558	Random LFO 3 Sync Type	0.0000	Off	Off	Off	On	On	On
+559	Random LFO 4 Sync Type	0.0000	Off	Off	Off	On	On	On
+560	Modulation 33 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+561	Modulation 33 Bipolar	0.0000	Off	Off	Off	On	On	On
+562	Modulation 33 Bypass	0.0000	Off	Off	Off	On	On	On
+563	Modulation 33 Power	0.5000	0	-9.98	-4.98	0	5	10
+564	Modulation 33 Stereo	0.0000	Off	Off	Off	On	On	On
+565	Modulation 34 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+566	Modulation 34 Bipolar	0.0000	Off	Off	Off	On	On	On
+567	Modulation 34 Bypass	0.0000	Off	Off	Off	On	On	On
+568	Modulation 34 Power	0.5000	0	-9.98	-4.98	0	5	10
+569	Modulation 34 Stereo	0.0000	Off	Off	Off	On	On	On
+570	Modulation 35 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+571	Modulation 35 Bipolar	0.0000	Off	Off	Off	On	On	On
+572	Modulation 35 Bypass	0.0000	Off	Off	Off	On	On	On
+573	Modulation 35 Power	0.5000	0	-9.98	-4.98	0	5	10
+574	Modulation 35 Stereo	0.0000	Off	Off	Off	On	On	On
+575	Modulation 36 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+576	Modulation 36 Bipolar	0.0000	Off	Off	Off	On	On	On
+577	Modulation 36 Bypass	0.0000	Off	Off	Off	On	On	On
+578	Modulation 36 Power	0.5000	0	-9.98	-4.98	0	5	10
+579	Modulation 36 Stereo	0.0000	Off	Off	Off	On	On	On
+580	Modulation 37 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+581	Modulation 37 Bipolar	0.0000	Off	Off	Off	On	On	On
+582	Modulation 37 Bypass	0.0000	Off	Off	Off	On	On	On
+583	Modulation 37 Power	0.5000	0	-9.98	-4.98	0	5	10
+584	Modulation 37 Stereo	0.0000	Off	Off	Off	On	On	On
+585	Modulation 38 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+586	Modulation 38 Bipolar	0.0000	Off	Off	Off	On	On	On
+587	Modulation 38 Bypass	0.0000	Off	Off	Off	On	On	On
+588	Modulation 38 Power	0.5000	0	-9.98	-4.98	0	5	10
+589	Modulation 38 Stereo	0.0000	Off	Off	Off	On	On	On
+590	Modulation 39 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+591	Modulation 39 Bipolar	0.0000	Off	Off	Off	On	On	On
+592	Modulation 39 Bypass	0.0000	Off	Off	Off	On	On	On
+593	Modulation 39 Power	0.5000	0	-9.98	-4.98	0	5	10
+594	Modulation 39 Stereo	0.0000	Off	Off	Off	On	On	On
+595	Modulation 40 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+596	Modulation 40 Bipolar	0.0000	Off	Off	Off	On	On	On
+597	Modulation 40 Bypass	0.0000	Off	Off	Off	On	On	On
+598	Modulation 40 Power	0.5000	0	-9.98	-4.98	0	5	10
+599	Modulation 40 Stereo	0.0000	Off	Off	Off	On	On	On
+600	Modulation 41 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+601	Modulation 41 Bipolar	0.0000	Off	Off	Off	On	On	On
+602	Modulation 41 Bypass	0.0000	Off	Off	Off	On	On	On
+603	Modulation 41 Power	0.5000	0	-9.98	-4.98	0	5	10
+604	Modulation 41 Stereo	0.0000	Off	Off	Off	On	On	On
+605	Modulation 42 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+606	Modulation 42 Bipolar	0.0000	Off	Off	Off	On	On	On
+607	Modulation 42 Bypass	0.0000	Off	Off	Off	On	On	On
+608	Modulation 42 Power	0.5000	0	-9.98	-4.98	0	5	10
+609	Modulation 42 Stereo	0.0000	Off	Off	Off	On	On	On
+610	Modulation 43 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+611	Modulation 43 Bipolar	0.0000	Off	Off	Off	On	On	On
+612	Modulation 43 Bypass	0.0000	Off	Off	Off	On	On	On
+613	Modulation 43 Power	0.5000	0	-9.98	-4.98	0	5	10
+614	Modulation 43 Stereo	0.0000	Off	Off	Off	On	On	On
+615	Modulation 44 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+616	Modulation 44 Bipolar	0.0000	Off	Off	Off	On	On	On
+617	Modulation 44 Bypass	0.0000	Off	Off	Off	On	On	On
+618	Modulation 44 Power	0.5000	0	-9.98	-4.98	0	5	10
+619	Modulation 44 Stereo	0.0000	Off	Off	Off	On	On	On
+620	Modulation 45 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+621	Modulation 45 Bipolar	0.0000	Off	Off	Off	On	On	On
+622	Modulation 45 Bypass	0.0000	Off	Off	Off	On	On	On
+623	Modulation 45 Power	0.5000	0	-9.98	-4.98	0	5	10
+624	Modulation 45 Stereo	0.0000	Off	Off	Off	On	On	On
+625	Modulation 46 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+626	Modulation 46 Bipolar	0.0000	Off	Off	Off	On	On	On
+627	Modulation 46 Bypass	0.0000	Off	Off	Off	On	On	On
+628	Modulation 46 Power	0.5000	0	-9.98	-4.98	0	5	10
+629	Modulation 46 Stereo	0.0000	Off	Off	Off	On	On	On
+630	Modulation 47 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+631	Modulation 47 Bipolar	0.0000	Off	Off	Off	On	On	On
+632	Modulation 47 Bypass	0.0000	Off	Off	Off	On	On	On
+633	Modulation 47 Power	0.5000	0	-9.98	-4.98	0	5	10
+634	Modulation 47 Stereo	0.0000	Off	Off	Off	On	On	On
+635	Modulation 48 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+636	Modulation 48 Bipolar	0.0000	Off	Off	Off	On	On	On
+637	Modulation 48 Bypass	0.0000	Off	Off	Off	On	On	On
+638	Modulation 48 Power	0.5000	0	-9.98	-4.98	0	5	10
+639	Modulation 48 Stereo	0.0000	Off	Off	Off	On	On	On
+640	Modulation 49 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+641	Modulation 49 Bipolar	0.0000	Off	Off	Off	On	On	On
+642	Modulation 49 Bypass	0.0000	Off	Off	Off	On	On	On
+643	Modulation 49 Power	0.5000	0	-9.98	-4.98	0	5	10
+644	Modulation 49 Stereo	0.0000	Off	Off	Off	On	On	On
+645	Modulation 50 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+646	Modulation 50 Bipolar	0.0000	Off	Off	Off	On	On	On
+647	Modulation 50 Bypass	0.0000	Off	Off	Off	On	On	On
+648	Modulation 50 Power	0.5000	0	-9.98	-4.98	0	5	10
+649	Modulation 50 Stereo	0.0000	Off	Off	Off	On	On	On
+650	Modulation 51 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+651	Modulation 51 Bipolar	0.0000	Off	Off	Off	On	On	On
+652	Modulation 51 Bypass	0.0000	Off	Off	Off	On	On	On
+653	Modulation 51 Power	0.5000	0	-9.98	-4.98	0	5	10
+654	Modulation 51 Stereo	0.0000	Off	Off	Off	On	On	On
+655	Modulation 52 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+656	Modulation 52 Bipolar	0.0000	Off	Off	Off	On	On	On
+657	Modulation 52 Bypass	0.0000	Off	Off	Off	On	On	On
+658	Modulation 52 Power	0.5000	0	-9.98	-4.98	0	5	10
+659	Modulation 52 Stereo	0.0000	Off	Off	Off	On	On	On
+660	Modulation 53 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+661	Modulation 53 Bipolar	0.0000	Off	Off	Off	On	On	On
+662	Modulation 53 Bypass	0.0000	Off	Off	Off	On	On	On
+663	Modulation 53 Power	0.5000	0	-9.98	-4.98	0	5	10
+664	Modulation 53 Stereo	0.0000	Off	Off	Off	On	On	On
+665	Modulation 54 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+666	Modulation 54 Bipolar	0.0000	Off	Off	Off	On	On	On
+667	Modulation 54 Bypass	0.0000	Off	Off	Off	On	On	On
+668	Modulation 54 Power	0.5000	0	-9.98	-4.98	0	5	10
+669	Modulation 54 Stereo	0.0000	Off	Off	Off	On	On	On
+670	Modulation 55 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+671	Modulation 55 Bipolar	0.0000	Off	Off	Off	On	On	On
+672	Modulation 55 Bypass	0.0000	Off	Off	Off	On	On	On
+673	Modulation 55 Power	0.5000	0	-9.98	-4.98	0	5	10
+674	Modulation 55 Stereo	0.0000	Off	Off	Off	On	On	On
+675	Modulation 56 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+676	Modulation 56 Bipolar	0.0000	Off	Off	Off	On	On	On
+677	Modulation 56 Bypass	0.0000	Off	Off	Off	On	On	On
+678	Modulation 56 Power	0.5000	0	-9.98	-4.98	0	5	10
+679	Modulation 56 Stereo	0.0000	Off	Off	Off	On	On	On
+680	Modulation 57 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+681	Modulation 57 Bipolar	0.0000	Off	Off	Off	On	On	On
+682	Modulation 57 Bypass	0.0000	Off	Off	Off	On	On	On
+683	Modulation 57 Power	0.5000	0	-9.98	-4.98	0	5	10
+684	Modulation 57 Stereo	0.0000	Off	Off	Off	On	On	On
+685	Modulation 58 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+686	Modulation 58 Bipolar	0.0000	Off	Off	Off	On	On	On
+687	Modulation 58 Bypass	0.0000	Off	Off	Off	On	On	On
+688	Modulation 58 Power	0.5000	0	-9.98	-4.98	0	5	10
+689	Modulation 58 Stereo	0.0000	Off	Off	Off	On	On	On
+690	Modulation 59 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+691	Modulation 59 Bipolar	0.0000	Off	Off	Off	On	On	On
+692	Modulation 59 Bypass	0.0000	Off	Off	Off	On	On	On
+693	Modulation 59 Power	0.5000	0	-9.98	-4.98	0	5	10
+694	Modulation 59 Stereo	0.0000	Off	Off	Off	On	On	On
+695	Modulation 60 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+696	Modulation 60 Bipolar	0.0000	Off	Off	Off	On	On	On
+697	Modulation 60 Bypass	0.0000	Off	Off	Off	On	On	On
+698	Modulation 60 Power	0.5000	0	-9.98	-4.98	0	5	10
+699	Modulation 60 Stereo	0.0000	Off	Off	Off	On	On	On
+700	Modulation 61 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+701	Modulation 61 Bipolar	0.0000	Off	Off	Off	On	On	On
+702	Modulation 61 Bypass	0.0000	Off	Off	Off	On	On	On
+703	Modulation 61 Power	0.5000	0	-9.98	-4.98	0	5	10
+704	Modulation 61 Stereo	0.0000	Off	Off	Off	On	On	On
+705	Modulation 62 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+706	Modulation 62 Bipolar	0.0000	Off	Off	Off	On	On	On
+707	Modulation 62 Bypass	0.0000	Off	Off	Off	On	On	On
+708	Modulation 62 Power	0.5000	0	-9.98	-4.98	0	5	10
+709	Modulation 62 Stereo	0.0000	Off	Off	Off	On	On	On
+710	Modulation 63 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+711	Modulation 63 Bipolar	0.0000	Off	Off	Off	On	On	On
+712	Modulation 63 Bypass	0.0000	Off	Off	Off	On	On	On
+713	Modulation 63 Power	0.5000	0	-9.98	-4.98	0	5	10
+714	Modulation 63 Stereo	0.0000	Off	Off	Off	On	On	On
+715	Modulation 64 Amount	0.5000	0	-0.998	-0.498	0	0.5	1
+716	Modulation 64 Bipolar	0.0000	Off	Off	Off	On	On	On
+717	Modulation 64 Bypass	0.0000	Off	Off	Off	On	On	On
+718	Modulation 64 Power	0.5000	0	-9.98	-4.98	0	5	10
+719	Modulation 64 Stereo	0.0000	Off	Off	Off	On	On	On
+720	Compressor Mix	1.0000	1	0.001	0.251	0.5	0.75	1
+721	Sample Bounce	0.0000	Off	Off	Off	On	On	On
+722	Voice Transpose	0.5000	0	-48	-24	0	24	48
+723	Stereo Mode	0.0000	SPREAD	SPREAD	SPREAD	ROTATE	ROTATE	ROTATE
+724	Chorus Filter Spread	1.0000	1	0.001	0.251	0.5	0.75	1
+725	Reverb Delay	0.0000	0 secs	0.0003 secs	0.0753 secs	0.15 secs	0.225 secs	0.3 secs
+726	Voice Override	0.0000	Kill	Kill	Kill	Steal	Steal	Steal
+727	Bypass	0.0000	0	0	0	60	60	60
+728	LFO 1 Transpose	0.5000	-12	-60	-36	-12	12	36
+729	LFO 1 Tune	0.5000	0	-99.8	-49.8	0	50	100
+730	LFO 2 Transpose	0.5000	-12	-60	-36	-12	12	36
+731	LFO 2 Tune	0.5000	0	-99.8	-49.8	0	50	100
+732	LFO 3 Transpose	0.5000	-12	-60	-36	-12	12	36
+733	LFO 3 Tune	0.5000	0	-99.8	-49.8	0	50	100
+734	LFO 4 Transpose	0.5000	-12	-60	-36	-12	12	36
+735	LFO 4 Tune	0.5000	0	-99.8	-49.8	0	50	100
+736	LFO 5 Transpose	0.5000	-12	-60	-36	-12	12	36
+737	LFO 5 Tune	0.5000	0	-99.8	-49.8	0	50	100
+738	LFO 6 Transpose	0.5000	-12	-60	-36	-12	12	36
+739	LFO 6 Tune	0.5000	0	-99.8	-49.8	0	50	100
+740	LFO 7 Transpose	0.5000	-12	-60	-36	-12	12	36
+741	LFO 7 Tune	0.5000	0	-99.8	-49.8	0	50	100
+742	LFO 8 Transpose	0.5000	-12	-60	-36	-12	12	36
+743	LFO 8 Tune	0.5000	0	-99.8	-49.8	0	50	100
+744	Random LFO 1 Transpose	0.5000	-12	-60	-36	-12	12	36
+745	Random LFO 1 Tune	0.5000	0	-99.8	-49.8	0	50	100
+746	Random LFO 2 Transpose	0.5000	-12	-60	-36	-12	12	36
+747	Random LFO 2 Tune	0.5000	0	-99.8	-49.8	0	50	100
+748	Random LFO 3 Transpose	0.5000	-12	-60	-36	-12	12	36
+749	Random LFO 3 Tune	0.5000	0	-99.8	-49.8	0	50	100
+750	Random LFO 4 Transpose	0.5000	-12	-60	-36	-12	12	36
+751	Random LFO 4 Tune	0.5000	0	-99.8	-49.8	0	50	100
+752	Filter 1 Formant Spread	0.5000	0%	-99.8%	-49.8%	0%	50%	100%
+753	Filter 2 Formant Spread	0.5000	0%	-99.8%	-49.8%	0%	50%	100%
+754	Filter fx Formant Spread	0.5000	0%	-99.8%	-49.8%	0%	50%	100%
+755	LFO 1 Smooth Mode	1.0000	On	Off	Off	On	On	On
+756	LFO 1 Smooth Time	0.1786	0.00552427 secs	0.000986085 secs	0.0111563 secs	0.125 secs	1.41421 secs	16 secs
+757	LFO 2 Smooth Mode	1.0000	On	Off	Off	On	On	On
+758	LFO 2 Smooth Time	0.1786	0.00552427 secs	0.000986085 secs	0.0111563 secs	0.125 secs	1.41421 secs	16 secs
+759	LFO 3 Smooth Mode	1.0000	On	Off	Off	On	On	On
+760	LFO 3 Smooth Time	0.1786	0.00552427 secs	0.000986085 secs	0.0111563 secs	0.125 secs	1.41421 secs	16 secs
+761	LFO 4 Smooth Mode	1.0000	On	Off	Off	On	On	On
+762	LFO 4 Smooth Time	0.1786	0.00552427 secs	0.000986085 secs	0.0111563 secs	0.125 secs	1.41421 secs	16 secs
+763	LFO 5 Smooth Mode	1.0000	On	Off	Off	On	On	On
+764	LFO 5 Smooth Time	0.1786	0.00552427 secs	0.000986085 secs	0.0111563 secs	0.125 secs	1.41421 secs	16 secs
+765	LFO 6 Smooth Mode	1.0000	On	Off	Off	On	On	On
+766	LFO 6 Smooth Time	0.1786	0.00552427 secs	0.000986085 secs	0.0111563 secs	0.125 secs	1.41421 secs	16 secs
+767	LFO 7 Smooth Mode	1.0000	On	Off	Off	On	On	On
+768	LFO 7 Smooth Time	0.1786	0.00552427 secs	0.000986085 secs	0.0111563 secs	0.125 secs	1.41421 secs	16 secs
+769	LFO 8 Smooth Mode	1.0000	On	Off	Off	On	On	On
+770	LFO 8 Smooth Time	0.1786	0.00552427 secs	0.000986085 secs	0.0111563 secs	0.125 secs	1.41421 secs	16 secs
+771	View Spectrogram	0.0000	Off	Off	On	On	env	env
+772	Oscillator 1 Frequency Morph Phase	0.5000	0.5	0.001	0.251	0.5	0.75	1
+773	Oscillator 2 Frequency Morph Phase	0.5000	0.5	0.001	0.251	0.5	0.75	1
+774	Oscillator 3 Frequency Morph Phase	0.5000	0.5	0.001	0.251	0.5	0.75	1
